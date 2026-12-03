@@ -1,0 +1,30 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "*",
+		"android": "*",
+		"mac": "*",
+		"ios": "*"
+	},
+	"version": "v1.3.0",
+	"id": "yourname.graphics-info",
+	"name": "Graphics Settings",
+	"developer": "yourname",
+	"description": "Graphics button in Settings for texture quality, plus an animated TON 618 main menu.",
+	"tags": ["utility", "interface"],
+	"settings": {
+		"texture-quality": {
+			"type": "string",
+			"name": "Texture quality",
+			"description": "Low, Medium or High. Restart the game to apply.",
+			"default": "Medium",
+			"one-of": ["Low", "Medium", "High"]
+		},
+		"ton618": {
+			"type": "bool",
+			"name": "Animated TON 618 menu",
+			"description": "Shows an animated black hole on the main menu. Restart the menu to apply.",
+			"default": true
+		}
+	}
+}
