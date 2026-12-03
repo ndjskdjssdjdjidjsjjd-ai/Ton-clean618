@@ -1,0 +1,26 @@
+name: Build Geode Mod
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  build:
+    name: Build (Android 64-bit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the mod
+        uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          target: Android64
+          sdk: nightly
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ton-clean618-android64
+          path: ${{ steps.build.outputs.build-output }}
